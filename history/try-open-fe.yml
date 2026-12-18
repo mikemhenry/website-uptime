@@ -1,7 +1,7 @@
 url: https://try.openfree.energy
-status: up
-code: 200
-responseTime: 548
-lastUpdated: 2026-12-18T18:27:37.892Z
+status: degraded
+code: 522
+responseTime: 58916
+lastUpdated: 2026-12-18T22:22:00.250Z
 startTime: 2024-04-19T17:50:54.902Z
 generator: Upptime <https://github.com/upptime/upptime>
