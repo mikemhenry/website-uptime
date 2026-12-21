@@ -13,7 +13,7 @@
     "time": 428,
     "timeDay": 268,
     "timeWeek": 377,
-    "timeMonth": 367,
+    "timeMonth": 371,
     "timeYear": 429,
     "dailyMinutesDown": {
       "2026-01-26": 81
@@ -33,7 +33,7 @@
     "time": 303,
     "timeDay": 135,
     "timeWeek": 247,
-    "timeMonth": 262,
+    "timeMonth": 264,
     "timeYear": 286,
     "dailyMinutesDown": {}
   },
@@ -44,14 +44,14 @@
     "slug": "try-open-fe",
     "status": "degraded",
     "uptime": "50.23%",
-    "uptimeDay": "61.16%",
-    "uptimeWeek": "67.39%",
-    "uptimeMonth": "91.14%",
+    "uptimeDay": "60.49%",
+    "uptimeWeek": "65.82%",
+    "uptimeMonth": "90.77%",
     "uptimeYear": "31.17%",
     "time": 5061,
-    "timeDay": 27425,
+    "timeDay": 24568,
     "timeWeek": 18123,
-    "timeMonth": 9312,
+    "timeMonth": 9501,
     "timeYear": 5061,
     "dailyMinutesDown": {
       "2026-08-25": 234,
@@ -317,7 +317,7 @@
       "2026-12-18": 684,
       "2026-12-19": 617,
       "2026-12-20": 559,
-      "2026-12-21": 0
+      "2026-12-21": 159
     }
   },
   {
@@ -334,7 +334,7 @@
     "time": 237,
     "timeDay": 107,
     "timeWeek": 254,
-    "timeMonth": 228,
+    "timeMonth": 227,
     "timeYear": 238,
     "dailyMinutesDown": {}
   },
@@ -352,7 +352,7 @@
     "time": 271,
     "timeDay": 59,
     "timeWeek": 208,
-    "timeMonth": 190,
+    "timeMonth": 191,
     "timeYear": 265,
     "dailyMinutesDown": {
       "2026-02-19": 173,
@@ -378,7 +378,7 @@
     "time": 264,
     "timeDay": 41,
     "timeWeek": 177,
-    "timeMonth": 202,
+    "timeMonth": 199,
     "timeYear": 251,
     "dailyMinutesDown": {
       "2026-02-19": 173,
