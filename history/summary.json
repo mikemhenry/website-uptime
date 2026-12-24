@@ -34,7 +34,7 @@
     "timeDay": 241,
     "timeWeek": 268,
     "timeMonth": 276,
-    "timeYear": 287,
+    "timeYear": 286,
     "dailyMinutesDown": {}
   },
   {
@@ -42,17 +42,17 @@
     "url": "https://try.openfree.energy",
     "icon": "https://icons.duckduckgo.com/ip3/try.openfree.energy.ico",
     "slug": "try-open-fe",
-    "status": "up",
-    "uptime": "50.26%",
-    "uptimeDay": "49.28%",
-    "uptimeWeek": "60.71%",
+    "status": "degraded",
+    "uptime": "50.28%",
+    "uptimeDay": "68.99%",
+    "uptimeWeek": "65.25%",
     "uptimeMonth": "87.54%",
-    "uptimeYear": "31.59%",
-    "time": 5433,
-    "timeDay": 12151,
-    "timeWeek": 18385,
-    "timeMonth": 10307,
-    "timeYear": 5433,
+    "uptimeYear": "31.70%",
+    "time": 5639,
+    "timeDay": 15013,
+    "timeWeek": 18380,
+    "timeMonth": 10839,
+    "timeYear": 5639,
     "dailyMinutesDown": {
       "2026-08-25": 234,
       "2026-08-24": 1440,
@@ -298,7 +298,6 @@
       "2025-12-27": 1440,
       "2025-12-26": 1440,
       "2025-12-25": 1440,
-      "2025-12-24": 1440,
       "2026-08-27": 242,
       "2026-08-26": 159,
       "2026-08-28": 296,
@@ -317,7 +316,8 @@
       "2026-12-20": 559,
       "2026-12-21": 847,
       "2026-12-22": 284,
-      "2026-12-23": 446
+      "2026-12-23": 446,
+      "2026-12-24": 0
     }
   },
   {
