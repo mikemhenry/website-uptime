@@ -42,17 +42,17 @@
     "url": "https://try.openfree.energy",
     "icon": "https://icons.duckduckgo.com/ip3/try.openfree.energy.ico",
     "slug": "try-open-fe",
-    "status": "up",
+    "status": "degraded",
     "uptime": "50.35%",
-    "uptimeDay": "42.91%",
+    "uptimeDay": "50.10%",
     "uptimeWeek": "57.73%",
     "uptimeMonth": "80.19%",
-    "uptimeYear": "32.65%",
-    "time": 6830,
-    "timeDay": 370,
-    "timeWeek": 16530,
-    "timeMonth": 13632,
-    "timeYear": 6830,
+    "uptimeYear": "32.67%",
+    "time": 7004,
+    "timeDay": 13268,
+    "timeWeek": 17431,
+    "timeMonth": 14012,
+    "timeYear": 7004,
     "dailyMinutesDown": {
       "2026-08-25": 234,
       "2026-08-24": 1440,
@@ -316,7 +316,8 @@
       "2026-12-26": 819,
       "2026-12-28": 339,
       "2026-12-27": 283,
-      "2026-12-29": 1085
+      "2026-12-29": 1085,
+      "2026-12-30": 0
     }
   },
   {
