@@ -13,7 +13,7 @@
     "time": 428,
     "timeDay": 301,
     "timeWeek": 418,
-    "timeMonth": 395,
+    "timeMonth": 397,
     "timeYear": 429,
     "dailyMinutesDown": {
       "2026-01-26": 81
@@ -33,7 +33,7 @@
     "time": 303,
     "timeDay": 87,
     "timeWeek": 253,
-    "timeMonth": 267,
+    "timeMonth": 271,
     "timeYear": 284,
     "dailyMinutesDown": {}
   },
@@ -43,15 +43,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/try.openfree.energy.ico",
     "slug": "try-open-fe",
     "status": "degraded",
-    "uptime": "50.35%",
-    "uptimeDay": "48.38%",
-    "uptimeWeek": "55.43%",
-    "uptimeMonth": "78.49%",
+    "uptime": "50.34%",
+    "uptimeDay": "40.16%",
+    "uptimeWeek": "54.26%",
+    "uptimeMonth": "78.22%",
     "uptimeYear": "32.76%",
     "time": 7272,
     "timeDay": 23538,
     "timeWeek": 18187,
-    "timeMonth": 14136,
+    "timeMonth": 14330,
     "timeYear": 7272,
     "dailyMinutesDown": {
       "2026-08-25": 234,
@@ -317,7 +317,7 @@
       "2026-12-27": 283,
       "2026-12-29": 1085,
       "2026-12-30": 640,
-      "2026-12-31": 104
+      "2026-12-31": 223
     }
   },
   {
@@ -334,7 +334,7 @@
     "time": 237,
     "timeDay": 144,
     "timeWeek": 216,
-    "timeMonth": 223,
+    "timeMonth": 227,
     "timeYear": 237,
     "dailyMinutesDown": {}
   },
@@ -378,7 +378,7 @@
     "time": 263,
     "timeDay": 178,
     "timeWeek": 194,
-    "timeMonth": 197,
+    "timeMonth": 200,
     "timeYear": 249,
     "dailyMinutesDown": {
       "2026-02-19": 173,
