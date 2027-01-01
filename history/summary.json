@@ -12,9 +12,9 @@
     "uptimeYear": "99.98%",
     "time": 428,
     "timeDay": 301,
-    "timeWeek": 418,
+    "timeWeek": 430,
     "timeMonth": 397,
-    "timeYear": 429,
+    "timeYear": 418,
     "dailyMinutesDown": {
       "2026-01-26": 81
     }
@@ -32,7 +32,7 @@
     "uptimeYear": "100.00%",
     "time": 303,
     "timeDay": 87,
-    "timeWeek": 253,
+    "timeWeek": 254,
     "timeMonth": 271,
     "timeYear": 284,
     "dailyMinutesDown": {}
@@ -42,17 +42,17 @@
     "url": "https://try.openfree.energy",
     "icon": "https://icons.duckduckgo.com/ip3/try.openfree.energy.ico",
     "slug": "try-open-fe",
-    "status": "up",
-    "uptime": "50.31%",
-    "uptimeDay": "7.17%",
-    "uptimeWeek": "48.67%",
+    "status": "degraded",
+    "uptime": "50.32%",
+    "uptimeDay": "21.41%",
+    "uptimeWeek": "49.79%",
     "uptimeMonth": "75.91%",
-    "uptimeYear": "32.76%",
-    "time": 7236,
-    "timeDay": 13320,
-    "timeWeek": 17313,
-    "timeMonth": 14137,
-    "timeYear": 7236,
+    "uptimeYear": "32.82%",
+    "time": 7506,
+    "timeDay": 32805,
+    "timeWeek": 18913,
+    "timeMonth": 14749,
+    "timeYear": 7506,
     "dailyMinutesDown": {
       "2026-08-25": 234,
       "2026-08-24": 1440,
@@ -290,7 +290,6 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
       "2026-08-27": 242,
       "2026-08-26": 159,
       "2026-08-28": 296,
@@ -317,7 +316,8 @@
       "2026-12-27": 283,
       "2026-12-29": 1085,
       "2026-12-30": 640,
-      "2026-12-31": 1235
+      "2026-12-31": 1235,
+      "2027-01-01": 0
     }
   },
   {
@@ -333,7 +333,7 @@
     "uptimeYear": "100.00%",
     "time": 237,
     "timeDay": 144,
-    "timeWeek": 216,
+    "timeWeek": 224,
     "timeMonth": 227,
     "timeYear": 237,
     "dailyMinutesDown": {}
@@ -351,7 +351,7 @@
     "uptimeYear": "99.18%",
     "time": 269,
     "timeDay": 102,
-    "timeWeek": 189,
+    "timeWeek": 194,
     "timeMonth": 193,
     "timeYear": 261,
     "dailyMinutesDown": {
@@ -377,9 +377,9 @@
     "uptimeYear": "99.19%",
     "time": 263,
     "timeDay": 178,
-    "timeWeek": 194,
+    "timeWeek": 189,
     "timeMonth": 200,
-    "timeYear": 249,
+    "timeYear": 248,
     "dailyMinutesDown": {
       "2026-02-19": 173,
       "2026-03-10": 38,
